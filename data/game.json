@@ -1,0 +1,11 @@
+{
+	"game": "Tony Hawk's Underground 2",
+	"creator": "Aurora Lucias",
+	"filler_item_name": "Sparrow Steals your Check",
+	
+	"starting_items": [
+		{
+			"items": ["Boston Unlock"]
+		}
+	]
+}

@@ -1,0 +1,174 @@
+[
+	{
+		"name": "25 WDT Points",
+		"category": ["WDT Points"],
+		"count": 64,
+		"useful": true,
+		"sort-key": "1-points",
+		"value": {
+			"tour_points": 25
+		}
+	},
+	{
+		"name": "50 WDT Points",
+		"category": ["WDT Points"],
+		"count": 68,
+		"useful": true,
+		"sort-key": "2-points",
+		"value": {
+			"tour_points": 50
+		}
+	},
+	{
+		"name": "75 WDT Points",
+		"category": ["WDT Points"],
+		"count": 8,
+		"useful": true,
+		"sort-key": "3-points",
+		"value": {
+			"tour_points": 75
+		}
+	},
+	,
+	{
+		"name": "100 WDT Points",
+		"category": ["WDT Points"],
+		"count": 4,
+		"useful": true,
+		"sort-key": "4-points",
+		"value": {
+			"tour_points": 100
+		}
+	},
+	{
+		"name": "Boston Pro Unlock",
+		"category": ["Pro Unlock"],
+		"progression": true,
+		"sort-key": "char-1-l1"
+	},
+	{
+		"name": "Barcelona Pro Unlock",
+		"category": ["Pro Unlock"],
+		"progression": true,
+		"sort-key": "char-1-l2"
+	},
+	{
+		"name": "Berlin Pro Unlock",
+		"category": ["Pro Unlock"],
+		"progression": true,
+		"sort-key": "char-1-l3"
+	},
+	{
+		"name": "Australia Pro Unlock",
+		"category": ["Pro Unlock"],
+		"progression": true,
+		"sort-key": "char-1-l4"
+	},
+	{
+		"name": "New Orleans Pro Unlock",
+		"category": ["Pro Unlock"],
+		"progression": true,
+		"sort-key": "char-1-l5"
+	},
+	{
+		"name": "Skatopia Pro Unlock",
+		"category": ["Pro Unlock"],
+		"progression": true,
+		"sort-key": "char-1-l6"
+	},
+	{
+		"name": "Boston Guest Unlock",
+		"category": ["Guest Unlock"],
+		"progression": true,
+		"sort-key": "char-2-l1"
+	},
+	{
+		"name": "Barcelona Guest Unlock",
+		"category": ["Guest Unlock"],
+		"progression": true,
+		"sort-key": "char-2-l2"
+	},
+	{
+		"name": "Berlin Guest Unlock",
+		"category": ["Guest Unlock"],
+		"progression": true,
+		"sort-key": "char-2-l3"
+	},
+	{
+		"name": "Australia Guest Unlock",
+		"category": ["Guest Unlock"],
+		"progression": true,
+		"sort-key": "char-2-l4"
+	},
+	{
+		"name": "New Orleans Guest Unlock",
+		"category": ["Guest Unlock"],
+		"progression": true,
+		"sort-key": "char-2-l5"
+	},
+	{
+		"name": "Skatopia Guest Unlock",
+		"category": ["Guest Unlock"],
+		"progression": true,
+		"sort-key": "char-2-l6"
+	},
+	{
+		"name": "Boston Secret Unlock",
+		"category": ["Secret Unlock"],
+		"progression": true,
+		"sort-key": "char-3-l1"
+	},
+	{
+		"name": "Barcelona Secret Unlock",
+		"category": ["Secret Unlock"],
+		"progression": true,
+		"sort-key": "char-3-l2"
+	},
+	{
+		"name": "Berlin Secret Unlock",
+		"category": ["Secret Unlock"],
+		"progression": true,
+		"sort-key": "char-3-l3"
+	},
+	{
+		"name": "Australia Secret Unlock",
+		"category": ["Secret Unlock"],
+		"progression": true,
+		"sort-key": "char-3-l4"
+	},
+	{
+		"name": "New Orleans Secret Unlock",
+		"category": ["Secret Unlock"],
+		"progression": true,
+		"sort-key": "char-3-l5"
+	},
+	{
+		"name": "Skatopia Secret Unlock",
+		"category": ["Secret Unlock"],
+		"progression": true,
+		"sort-key": "char-3-l6"
+	},
+	{
+		"name": "Boston Unlock",
+		"category": ["Level Unlock"],
+		"progression": true
+	},
+	{
+		"name": "Skatopia Unlock",
+		"progression": true
+	},
+	{
+		"name": "Skatopia Escape Unlock",
+		"progression": true
+	},
+	{
+		"name": "Messing with Beaverhausen",
+		"category": ["metaitem"],
+		"count": 2,
+	},
+	{
+		"name": "Firework Primed",
+		"category": ["metaitem"],
+		"count": 5,
+	}
+]

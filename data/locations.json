@@ -1,0 +1,269 @@
+{
+	"_comment": "TODO - Locations in Berlin, Australia, New Orleans and Skatopia"
+	
+	"data": [
+		{
+			"name": "Training - Keep the Focus",
+			"region": "Training You"
+		},
+		{
+			"name": "Boston - Find the Special Guest",
+			"region": "Boston You"
+		},
+		{
+			"name": "Boston - Find Ben Franklin",
+			"region": "Boston You"
+		},
+		{
+			"name": "Boston - Mark Your Territory",
+			"region": "Boston You"
+		},
+		{
+			"name": "Boston - Hospital Duty",
+			"region": "Boston You"
+		},
+		{
+			"name": "Boston - Arcade Machine High Score",
+			"region": "Boston You"
+		},
+		{
+			"name": "Boston - Dance, Sucka",
+			"region": "Boston You"
+		},
+		{
+			"name": "Boston - Decapitate the Statues",
+			"region": "Boston You"
+		},
+		{
+			"name": "Boston - Combo on the RV Ramp",
+			"region": "Boston You",
+			"requires": "|Boston RV Ramp Active|"
+		},
+		{
+			"name": "Boston - Combo the 4 Benches",
+			"region": "Boston Pro"
+		},
+		{
+			"name": "Boston - Ye Olde Cannon Grind",
+			"region": "Boston Pro"
+		},
+		{
+			"name": "Boston - Skitch a Seaworthy Vehicle",
+			"region": "Boston Pro"
+		},
+		{
+			"name": "Boston - Salute the General",
+			"region": "Boston Pro"
+		},
+		{
+			"name": "Boston - Great Balls of Fire",
+			"region": "Boston Pro"
+		},
+		{
+			"name": "Boston - Slap the Signs",
+			"region": "Boston Pro"
+		},
+		{
+			"name": "Boston - Tag a Big Billboard",
+			"region": "Boston Pro"
+		},
+		{
+			"name": "Boston - Finest Rails in Boston",
+			"region": "Boston Pro"
+		},
+		{
+			"name": "Boston - All About the Benjamins",
+			"region": "Boston Guest"
+		},
+		{
+			"name": "Boston - Combo On the High Seas",
+			"region": "Boston Guest"
+		},
+		{
+			"name": "Boston - Skate the Liberty Trail",
+			"region": "Boston Guest"
+		},
+		{
+			"name": "Boston - Team Challenge",
+			"region": "Boston Guest",
+			"requires": "|Boston Pro Unlock|"
+		},
+		{
+			"name": "Boston - Kill the Grind Blockers",
+			"region": "Boston Secret"
+		},
+		{
+			"name": "Boston - Jump the Cars",
+			"region": "Boston Secret"
+		},
+		{
+			"name": "Boston - Scooter Vs. Wheelchair",
+			"region": "Boston Secret"
+		},
+		{
+			"name": "Boston - Spine Transfer Tour",
+			"region": "Boston Secret"
+		},
+		{
+			"name": "Boston - Spine Transfer Tour",
+			"region": "Boston Secret"
+		},
+		{
+			"name": "Barcelona - Free the Bull Fighter",
+			"region": "Barcelona You"
+		},
+		{
+			"name": "Barcelona - Find the Special Guest",
+			"region": "Barcelona You"
+		},
+		{
+			"name": "Barcelona - Hit 5 Peds with Tomatos",
+			"region": "Barcelona You"
+		},
+		{
+			"name": "Barcelona - Spine over the Gull Planters",
+			"region": "Barcelona You"
+		},
+		{
+			"name": "Barcelona - Help Peg Leg",
+			"region": "Barcelona You"
+		},
+		{
+			"name": "Barcelona - Mark Your Territory",
+			"region": "Barcelona You"
+		},
+		{
+			"name": "Barcelona - Take Out the Trash",
+			"region": "Barcelona You"
+		},
+		{
+			"name": "Barcelona - Arcade Machine High Score",
+			"region": "Barcelona You"
+		},
+		{
+			"name": "Barcelona - Combo the Sants Benches",
+			"region": "Barcelona Pro"
+		},
+		{
+			"name": "Barcelona - Catapult 720 Grab",
+			"region": "Barcelona Pro"
+		},
+		{
+			"name": "Barcelona - Tag the Big Billboard",
+			"region": "Barcelona Pro"
+		},
+		{
+			"name": "Barcelona - Focus Combos",
+			"region": "Barcelona Pro"
+		},
+		{
+			"name": "Barcelona - Rail Rated Challenge",
+			"region": "Barcelona Pro"
+		},
+		{
+			"name": "Barcelona - Transfer Over the Gull Entrance",
+			"region": "Barcelona Pro"
+		},
+		{
+			"name": "Barcelona - Acid Drop off a Tram",
+			"region": "Barcelona Pro"
+		},
+		{
+			"name": "Barcelona - Team Challenge",
+			"region": "Barcelona Pro",
+			"requires": "|Barcelona Guest Unlock|"
+		},
+		{
+			"name": "Barcelona - La Perdrera Spiral Rail",
+			"region": "Barcelona Guest"
+		},
+		{
+			"name": "Barcelona - Smells Like Bull Dung",
+			"region": "Barcelona Guest"
+		},
+		{
+			"name": "Barcelona - Make Your Own Phoenix",
+			"region": "Barcelona Guest"
+		},
+		{
+			"name": "Barcelona - Don't Touch the Ground",
+			"region": "Barcelona Guest",
+			"requires": "|Barcelona Maremagnum Access|"
+		},
+		{
+			"name": "Barcelona - Steve-O Vs. The Bull",
+			"region": "Barcelona Secret"
+		},
+		{
+			"name": "Barcelona - Park Guell Combo",
+			"region": "Barcelona Secret"
+		},
+		{
+			"name": "Barcelona - Yee Haw! Fan Boost",
+			"region": "Barcelona Secret"
+		},
+		{
+			"name": "Barcelona - Flip Barcelona's Finest",
+			"region": "Barcelona Secret"
+		},
+		{
+			"name": "Australia - Piss off the Construction Workers",
+			"region": "Australia Beaver Challenge",
+			"place_item": ["Messing with Beaverhausen"] 
+		},
+		{
+			"name": "Australia - Australia - Piss off the Bikini Girls",
+			"region": "Australia Beaver Challenge",
+			"place_item": ["Messing with Beaverhausen"] 
+		},
+		{
+			"name": "New Orleans - Raise the Dead",
+			"region": "New Orleans You"
+		},
+		{
+			"name": "New Orleans - Save New Orleans",
+			"region": "New Orleans You",
+			"requires": "|Spooky New Orleans|"
+		},
+		{
+			"name": "New Orleans - The Equalizer",
+			"region": "New Orleans Equalizer",
+			"place_item": ["Skatopia Unlock"] 
+		},
+		{
+			"name": "Skatopia - Spin Bomb",
+			"region": "Skatopia Bam",
+			"place_item": ["Firework Primed"] 
+		},
+		{
+			"name": "Skatopia - Rockets Battery",
+			"region": "Skatopia Bam",
+			"place_item": ["Firework Primed"] 
+		},
+		{
+			"name": "Skatopia - Fountain O' Glory",
+			"region": "Skatopia Bam",
+			"place_item": ["Firework Primed"] 
+		},
+		{
+			"name": "Skatopia - Box Bombs",
+			"region": "Skatopia Bam",
+			"place_item": ["Firework Primed"] 
+		},
+		{
+			"name": "Skatopia - Giant Bomb",
+			"region": "Skatopia Bam",
+			"place_item": ["Firework Primed"] 
+		},
+		{
+			"name": "Skatopia - Evacuate the Dogs",
+			"region": "Skatopia Dogs",
+			"place_item": ["Skatopia Escape Unlock"] 
+		},
+		{
+			"name": "Skatopia - Escape Line",
+			"region": "Skatopia Escape Line",
+			"victory": true
+		},
+	]
+}

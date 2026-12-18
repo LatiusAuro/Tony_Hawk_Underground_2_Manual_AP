@@ -1,0 +1,28 @@
+{
+	"user":{
+		"point_requirement":{
+			"type": "Range",
+			"display_name": "WDT Points Required",
+			"description": [
+				"Determines how many World Destruction Tour Points each level needs to progress.",
+				"Barcelona will need this many points, and each one after adds the same value.",
+				"Points from Beaverhausen, the Equalizer and from the endgame are not counted.",
+				"AM is equivalant to Easy with 400, PRO is equivalant to Medium with 500, and SICK is equivanant to Sick with 800."
+			],
+			"default": 600,
+			"range_start": 400,
+			"range_end": 1000,
+			"values": {
+				"AM": 400,
+				"PRO": 500,
+				"SICK": 800
+			}
+		},
+		"progressive_characters": {
+			"type": "Toggle",
+			"display_name": "Progressive Character Unlocks",
+			"default": false,
+			"description": "If enabled, replaces all character unlocks with progressive Pro / Guest / Secret unlocks."
+		}
+	}
+}

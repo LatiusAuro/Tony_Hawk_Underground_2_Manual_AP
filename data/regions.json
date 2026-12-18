@@ -1,0 +1,109 @@
+{
+	"Training You":{
+		"starting": true,
+		"connects_to": ["Boston You"]
+	},
+	"Boston You":{
+		"connects_to": ["Boston Pro", "Boston Franklin", "Boston Jessie", "Barcelona You"],
+		"requires": "|Boston Unlock|"
+	},
+	"Boston Pro":{
+		"requires": "|Boston Pro Unlock|"
+	},
+	"Boston Franklin":{
+		"requires": "|Boston Guest Unlock|"
+	},
+	"Boston Jessie":{
+		"requires": "|Boston Secret Unlock|"
+	},
+	"Barcelona You":{
+		"connects_to": ["Barcelona Pro", "Barcelona Bull Fighter", "Barcelona Steve-O", "Berlin You"],
+		"requires": "|Barcelona Unlock|"
+	},
+	"Barcelona Pro":{
+		"requires": "|Barcelona Pro Unlock|"
+	},
+	"Barcelona Bull Fighter":{
+		"requires": "|Barcelona Guest Unlock|"
+	},
+	"Barcelona Steve-O":{
+		"requires": "|Barcelona Secret Unlock|"
+	},
+	"Berlin You":{
+		"connects_to": ["Berlin Pro", "Berlin Graffiti Tagger", "Berlin Paulie", "Australia You"],
+		"requires": "|Berlin Unlock|"
+	},
+	"Berlin Pro":{
+		"requires": "|Berlin Pro Unlock|"
+	},
+	"Berlin Graffiti Tagger":{
+		"requires": "|Berlin Guest Unlock|"
+	},
+	"Berlin Paulie":{
+		"requires": "|Berlin Secret Unlock|"
+	},
+	"Australia You":{
+		"connects_to": ["Australia Pro", "Australia Shrimp Vendor", "Australia Aborigine", "Australia Beaver Challenge"],
+		"requires": "|Australia Unlock|"
+	},
+	"Australia Pro":{
+		"requires": "|Australia Pro Unlock|"
+	},
+	"Australia Shrimp Vendor":{
+		"requires": "|Australia Guest Unlock|"
+	},
+	"Australia Aborigine":{
+		"requires": "|Australia Secret Unlock|"
+	},
+	"Australia Beaver Challenge":{
+		"connects_to": ["New Orleans You"],
+		"requires": "|Australia Beaver Unlock|"
+	},
+	"New Orleans You":{
+		"connects_to": ["New Orleans Pro", "New Orleans Jester", "New Orleans Witch Doctor", "New Orleans Equalizer"],
+		"requires": "|Karma Finds a Way|"	
+	},
+	"New Orleans Pro":{
+		"requires": "|New Orleans Pro Unlock|"
+	},
+	"New Orleans Jester":{
+		"requires": "|New Orleans Guest Unlock|"
+	},
+	"New Orleans Witch Doctor":{
+		"requires": "|New Orleans Secret Unlock|"
+	},
+	"New Orleans Equalizer":{
+		"connects_to": ["Skatopia You"],
+		"requires": "|New Orleans Equalizer Unlock|"	
+	},
+	"Skatopia You":{
+		"connects_to": ["Skatopia Pro", "Skatopia Ryan", "Skatopia Bigfoot", "Skatopia Bam"],
+		"requires": "|Skatopia Unlock|"
+	},
+	"Skatopia Pro":{
+		"requires": "|Skatopia Pro Unlock|"
+	},
+	"Skatopia Ryan":{
+		"requires": "|Skatopia Guest Unlock|"
+	},
+	"Skatopia Bigfoot":{
+		"requires": "|Skatopia Secret Unlock|"
+	},
+	"Skatopia Bam":{
+		"connects_to": ["Skatopia Dogs"],
+		"requires": "|Skatopia Bam Unlock|"
+	},
+	"Skatopia Dogs":{
+		"connects_to": ["Skatopia Escape Line"],
+		"requires": "|Primed to Blow|"
+	},
+	"Skatopia Escape Line":{
+		"requires": "|Skatopia Escape Unlock|"
+	},
+	"Story Stats":{
+		"starting": true
+	},
+	"WDT Points":{
+		"starting": true
+	}
+}
