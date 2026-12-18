@@ -11,7 +11,7 @@
 		{"name": "Boston - Arcade Machine High Score", "region": "Boston You", "sort-key": "l1-c1-t5"},
 		{"name": "Boston - Dance, Sucka","region": "Boston You", "sort-key": "l1-c1-t6"},
 		{"name": "Boston - Decapitate the Statues", "region": "Boston You", "sort-key": "l1-c1-t7"},
-		{"name": "Boston - Combo on the RV Ramp", "region": "Boston You", "sort-key": "l1-c1-t8". "requires": "|Boston RV Ramp Active|"},
+		{"name": "Boston - Combo on the RV Ramp", "region": "Boston You", "sort-key": "l1-c1-t8", "requires": "|Boston RV Ramp Active|"},
 		{"name": "Boston - Combo the 4 Benches", "region": "Boston Pro", "sort-key": "l1-c2-t1"},
 		{"name": "Boston - Ye Olde Cannon Grind", "region": "Boston Pro", "sort-key": "l1-c2-t2"},
 		{"name": "Boston - Skitch a Seaworthy Vehicle", "region": "Boston Pro", "sort-key": "l1-c2-t3"},
