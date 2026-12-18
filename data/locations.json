@@ -124,7 +124,7 @@
 		{"name": "New Orleans - Big and Focused", "region": "New Orleans Pro", "sort-key": "l5-c2-t8"},
 		{"name": "New Orleans - Girls Gone Crazy Parade", "region": "New Orleans Guest", "sort-key": "l5-c3-t1"},
 		{"name": "New Orleans - Drop a Hurricane", "region": "New Orleans Guest", "sort-key": "l5-c3-t2"},
-		{"name": "New Orleans - Team Challenge", "region": "New Orleans Guest", "sort-key": "l5-c3-t3". "requires": "|New Orleans Pro|"},
+		{"name": "New Orleans - Team Challenge", "region": "New Orleans Guest", "sort-key": "l5-c3-t3", "requires": "|New Orleans Pro|"},
 		{"name": "New Orleans - Balcony Breaker", "region": "New Orleans Guest", "sort-key": "l5-c3-t4"},
 		{"name": "New Orleans - Tricycle Vs Zombie", "region": "New Orleans Secret", "sort-key": "l5-c4-t1"},
 		{"name": "New Orleans - Super Trash", "region": "New Orleans Secret", "sort-key": "l5-c4-t2"},
