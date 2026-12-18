@@ -132,7 +132,7 @@
 		{"name": "New Orleans - Sign Spinner", "region": "New Orleans Secret", "sort-key": "l5-c4-t4"},
 		{"name": "New Orleans - The Equalizer", "region": "New Orleans Equalizer", "sort-key": "l5-c5-t1", "place_item": ["Skatopia Unlock"]},
 
-		"name": "Skatopia - Arcade Machine High Score", "region": "Skatopia You", "sort-key": "l6-c1-t1"},
+		{"name": "Skatopia - Arcade Machine High Score", "region": "Skatopia You", "sort-key": "l6-c1-t1"},
 		{"name": "Skatopia - Locate the Chainsaw", "region": "Skatopia You", "sort-key": "l6-c1-t2"},
 		{"name": "Skatopia - The Legend of Bigfoot", "region": "Skatopia You", "sort-key": "l6-c1-t3", "requires": "|Skatpoia's Chainsaw Skateboard|"},
 		{"name": "Skatopia - Zipline Toss Drop", "region": "Skatopia You", "sort-key": "l6-c1-t4"},
