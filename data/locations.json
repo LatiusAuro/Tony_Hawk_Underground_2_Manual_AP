@@ -1,5 +1,5 @@
 {
-	"_comment": "TODO - Locations in Berlin, Australia, New Orleans and Skatopia"
+	"_comment": "TODO - Locations in Australia, New Orleans and Skatopia need to be added"
 	
 	"data": [
 		{"name": "Training - Keep the Focus", "region": "Training You", "sort-key": "l0-c1-t1"},
@@ -53,6 +53,31 @@
 		{"name": "Barcelona - Park Guell Combo", "region": "Barcelona Secret", "sort-key": "l2-c4-t2"},
 		{"name": "Barcelona - Yee Haw! Fan Boost", "region": "Barcelona Secret", "sort-key": "l2-c4-t3"},
 		{"name": "Barcelona - Flip Barcelona's Finest", "region": "Barcelona Secret", "sort-key": "l2-c4-t4"},
+
+		{"name": "Berlin - Inliners Rule", "region": "Berlin You", "sort-key": "l3-c1-t1"},
+		{"name": "Berlin - Free the Spirits", "region": "Berlin You", "sort-key": "l3-c1-t2"},
+		{"name": "Berlin - Find the Special Guest", "region": "Berlin You", "sort-key": "l3-c1-t3"},
+		{"name": "Berlin - Help Wee-Man", "region": "Berlin You", "sort-key": "l3-c1-t4"},
+		{"name": "Berlin - Stop the Kids from Smoking", "region": "Berlin You", "sort-key": "l3-c1-t5"},
+		{"name": "Berlin - Arcade Machine High Score", "region": "Berlin You", "sort-key": "l3-c1-t6"},
+		{"name": "Berlin - Find the Graffiti Tagger", "region": "Berlin You", "sort-key": "l3-c1-t7"},
+		{"name": "Berlin - Berlin Gets OWNED", "region": "Berlin You", "sort-key": "l3-c1-t8"},
+		{"name": "Berlin - Grind N Barf", "region": "Berlin Pro", "sort-key": "l3-c2-t1"},
+		{"name": "Berlin - Almighty Combo", "region": "Berlin Pro", "sort-key": "l3-c2-t2"},
+		{"name": "Berlin - Learn the Natas Spin", "region": "Berlin Pro", "sort-key": "l3-c2-t3"},
+		{"name": "Berlin - Hats on Fire", "region": "Berlin Pro", "sort-key": "l3-c2-t4"},
+		{"name": "Berlin - So Focused, So Clean", "region": "Berlin Pro", "sort-key": "l3-c2-t5"},
+		{"name": "Berlin - Tourist Line", "region": "Berlin Pro", "sort-key": "l3-c2-t6"},
+		{"name": "Berlin - Disrupt Comminication", "region": "Berlin Pro", "sort-key": "l3-c2-t7"},
+		{"name": "Berlin - Pro Tour Line", "region": "Berlin Pro", "sort-key": "l3-c2-t8"},
+		{"name": "Berlin - Paint Bomber", "region": "Berlin Guest", "sort-key": "l3-c3-t1"},
+		{"name": "Berlin - Mark Your Territory", "region": "Berlin Guest", "sort-key": "l3-c3-t2"},
+		{"name": "Berlin - Tag the Big Billboard", "region": "Berlin Guest", "sort-key": "l3-c3-t3"},
+		{"name": "Berlin - Tagger Skillz", "region": "Berlin Guest", "sort-key": "l3-c3-t4", "requires": "|Freed Berlin's Spirits|"},
+		{"name": "Berlin - Berlin Tour", "region": "Berlin Secret", "sort-key": "l3-c4-t1"},
+		{"name": "Berlin - Weelin' Combo", "region": "Berlin Secret", "sort-key": "l3-c4-t2"},
+		{"name": "Berlin - Skills on Wheels", "region": "Berlin Secret", "sort-key": "l3-c4-t3"},
+		{"name": "Berlin - Team Challenge", "region": "Berlin Secret", "sort-key": "l3-c4-t4", "requires": "|Berlin Pro Unlock|"},
 		
 		{"name": "Australia - Piss off the Construction Workers", "region": "Australia Beaver Challenge", "sort-key": "l4-c5-t1", "place_item": ["Messing with Beaverhausen"]},
 		{"name": "Australia - Australia - Piss off the Bikini Girls", "region": "Australia Beaver Challenge", "sort-key": "l4-c5-t2", "place_item": ["Messing with Beaverhausen"]},
