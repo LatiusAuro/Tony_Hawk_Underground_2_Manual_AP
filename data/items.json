@@ -2,7 +2,7 @@
 	{
 		"name": "25 WDT Points",
 		"category": ["WDT Points"],
-		"count": 64,
+		"count": 52,
 		"useful": true,
 		"sort-key": "1-points",
 		"value": {
@@ -12,7 +12,7 @@
 	{
 		"name": "50 WDT Points",
 		"category": ["WDT Points"],
-		"count": 68,
+		"count": 44,
 		"useful": true,
 		"sort-key": "2-points",
 		"value": {
@@ -22,7 +22,7 @@
 	{
 		"name": "75 WDT Points",
 		"category": ["WDT Points"],
-		"count": 8,
+		"count": 20,
 		"useful": true,
 		"sort-key": "3-points",
 		"value": {
@@ -33,7 +33,7 @@
 	{
 		"name": "100 WDT Points",
 		"category": ["WDT Points"],
-		"count": 4,
+		"count": 10,
 		"useful": true,
 		"sort-key": "4-points",
 		"value": {
