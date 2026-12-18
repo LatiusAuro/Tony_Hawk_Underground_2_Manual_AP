@@ -1,20 +1,8 @@
 {
-	"WDT Points":{
-		
-	},
-	"Pro Unlock":{
-		
-	},
-	"Guest Unlock":{
-		
-	},
-	"Secret Unlock":{
-		
-	},
-	"Level Unlock":{
-		
-	},
-	"metaitem":{
-		"hidden": true
-	}
+	"WDT Points": {},
+	"Pro Unlock": {},
+	"Guest Unlock": {},
+	"Secret Unlock": {},
+	"Level Unlock": {},
+	"metaitem": {"hidden": true}
 }
