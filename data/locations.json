@@ -1,5 +1,5 @@
 {
-	"_comment": "TODO - Locations in Australia, New Orleans and Skatopia need to be added"
+	"_comment": "TODO - Locations in Skatopia need to be added"
 	
 	"data": [
 		{"name": "Training - Keep the Focus", "region": "Training You", "sort-key": "l0-c1-t1"},
@@ -106,14 +106,30 @@
 		{"name": "Australia - Piss off the Construction Workers", "region": "Australia Beaver Challenge", "sort-key": "l4-c5-t1", "place_item": ["Messing with Beaverhausen"]},
 		{"name": "Australia - Australia - Piss off the Bikini Girls", "region": "Australia Beaver Challenge", "sort-key": "l4-c5-t2", "place_item": ["Messing with Beaverhausen"]},
 		
-		{
-			"name": "New Orleans - Raise the Dead",
-			"region": "New Orleans You"
-		},
-		{
-			"name": "New Orleans - Save New Orleans",
-			"region": "New Orleans You",
-			"requires": "|Spooky New Orleans|"},
+		{"name": "New Orleans - Arcade Machine High Score", "region": "New Orleans You", "sort-key": "l5-c1-t1"},
+		{"name": "New Orleans - Dance, Dance, Dance", "region": "New Orleans You", "sort-key": "l5-c1-t2"},
+		{"name": "New Orleans - Riverboat Slapper", "region": "New Orleans You", "sort-key": "l5-c1-t3"},
+		{"name": "New Orleans - Find the Jester", "region": "New Orleans You", "sort-key": "l5-c1-t4"},
+		{"name": "New Orleans - Mark Your Territory", "region": "New Orleans You", "sort-key": "l5-c1-t5"},
+		{"name": "New Orleans - Water Tower Slap", "region": "New Orleans You", "sort-key": "l5-c1-t6"},
+		{"name": "New Orleans - Raise the Dead", "region": "New Orleans You", "sort-key": "l5-c1-t7"},
+		{"name": "New Orleans - Save New Orleans", "region": "New Orleans You", "sort-key": "l5-c1-t8", "requires": "|Spooky New Orleans|"},
+		{"name": "New Orleans - Nawlins Street Spine", "region": "New Orleans Pro", "sort-key": "l5-c2-t1"},
+		{"name": "New Orleans - Wallie the Trolly", "region": "New Orleans Pro", "sort-key": "l5-c2-t2"},
+		{"name": "New Orleans - Spine Transfer Combo", "region": "New Orleans Pro", "sort-key": "l5-c2-t3"},
+		{"name": "New Orleans - Tag the Big Billboard", "region": "New Orleans Pro", "sort-key": "l5-c2-t4"},
+		{"name": "New Orleans - Manhole Manual", "region": "New Orleans Pro", "sort-key": "l5-c2-t5"},
+		{"name": "New Orleans - For the Birds", "region": "New Orleans Pro", "sort-key": "l5-c2-t6"},
+		{"name": "New Orleans - Gaslamp District", "region": "New Orleans Pro", "sort-key": "l5-c2-t7"},
+		{"name": "New Orleans - Big and Focused", "region": "New Orleans Pro", "sort-key": "l5-c2-t8"},
+		{"name": "New Orleans - Girls Gone Crazy Parade", "region": "New Orleans Guest", "sort-key": "l5-c3-t1"},
+		{"name": "New Orleans - Drop a Hurricane", "region": "New Orleans Guest", "sort-key": "l5-c3-t2"},
+		{"name": "New Orleans - Team Challenge", "region": "New Orleans Guest", "sort-key": "l5-c3-t3". "requires": "|New Orleans Pro|"},
+		{"name": "New Orleans - Balcony Breaker", "region": "New Orleans Guest", "sort-key": "l5-c3-t4"},
+		{"name": "New Orleans - Tricycle Vs Zombie", "region": "New Orleans Secret", "sort-key": "l5-c4-t1"},
+		{"name": "New Orleans - Super Trash", "region": "New Orleans Secret", "sort-key": "l5-c4-t2"},
+		{"name": "New Orleans - Natas Neversoft", "region": "New Orleans Secret", "sort-key": "l5-c4-t3"},
+		{"name": "New Orleans - Sign Spinner", "region": "New Orleans Secret", "sort-key": "l5-c4-t4"},
 		{"name": "New Orleans - The Equalizer", "region": "New Orleans Equalizer", "sort-key": "l5-c5-t1", "place_item": ["Skatopia Unlock"]},
 		
 		{"name": "Skatopia - Spin Bomb", "region": "Skatopia Bam", "sort-key": "l6-c5-t1", "place_item": ["Firework Primed"]},
