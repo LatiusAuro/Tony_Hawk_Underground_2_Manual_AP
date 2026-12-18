@@ -53,7 +53,7 @@
 		"requires": "|Australia Guest Unlock|"
 	},
 	"Australia Aborigine":{
-		"requires": "|Australia Secret Unlock|"
+		"requires": "|Australia Secret Unlock| AND |Australia's Sleeping Beauty|"
 	},
 	"Australia Beaver Challenge":{
 		"connects_to": ["New Orleans You"],
@@ -87,7 +87,7 @@
 		"requires": "|Skatopia Guest Unlock|"
 	},
 	"Skatopia Bigfoot":{
-		"requires": "|Skatopia Secret Unlock|"
+		"requires": "|Skatopia Secret Unlock| AND |Skatpoia's Chainsaw Skateboard|"
 	},
 	"Skatopia Bam":{
 		"connects_to": ["Skatopia Dogs"],
