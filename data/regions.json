@@ -70,7 +70,7 @@
 		"requires": "|New Orleans Guest Unlock|"
 	},
 	"New Orleans Witch Doctor":{
-		"requires": "|New Orleans Secret Unlock|"
+		"requires": "|New Orleans Secret Unlock| AND |Spooky New Orleans|"
 	},
 	"New Orleans Equalizer":{
 		"connects_to": ["Skatopia You"],
