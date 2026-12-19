@@ -25,6 +25,24 @@
 			"default": false,
 			"description": "If enabled, adds items and checks for Classic Mode."
 		},
+		"stat_rando":{
+			"type": "Toggle",
+			"display_name": "Randomize Stat Points",
+			"default": false,
+			"description": [
+				"If enabled, adds items for Stat Points.",
+				"This adds 70 items but no extra checks.",
+				"WARNING - Stats are not taken into account for any location!"]
+		},
+		"stat_checks":{
+			"type": "Toggle",
+			"display_name": "Stat Upgrades as Checks",
+			"default": false,
+			"description": [
+				"If enabled, adds locations for gaining Stat Points in Story Mode.",
+				"This adds 70 extra checks to Story Mode.",
+				"WARNING - Stats are not taken into account for any location!"]
+		},
 		"progressive_characters": {
 			"type": "Toggle",
 			"display_name": "Progressive Character Unlocks",
