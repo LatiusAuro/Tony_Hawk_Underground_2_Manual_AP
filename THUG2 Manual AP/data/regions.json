@@ -90,59 +90,59 @@
 	"Skatopia Secret":{
 		"requires": "|Skatopia Secret Unlock| AND |Skatpoia's Chainsaw Skateboard|"
 	},
-	"Barcelona Classic:"{
+	"Barcelona Classic":{
 		"connects_to": ["Australia Classic", "Skatopia Classic"],
 		"requires": "|Barcelona Classic Unlock|"
 	},
-	"Australia Classic:"{
+	"Australia Classic":{
 		"connects_to": ["Berlin Classic"],
 		"requires": "|Australia Classic Unlock|"
 	},
-	"Skatopia Classic:"{
+	"Skatopia Classic":{
 		"connects_to": ["Berlin Classic"],
 		"requires": "|Skatopia Classic Unlock|"
 	},
-	"Berlin Classic:"{
+	"Berlin Classic":{
 		"connects_to": ["Airport Classic", "School Classic"],
 		"requires": "|Berlin Classic Unlock|"
 	},
-	"Airport Classic:"{
+	"Airport Classic":{
 		"connects_to": ["Downhill Jam Classic"],
 		"requires": "|Airport Classic Unlock|"
 	},
-	"School Classic:"{
+	"School Classic":{
 		"connects_to": ["Downhill Jam Classic"],
 		"requires": "|School Classic Unlock|"
 	},
-	"Downhill Jam Classic:"{
+	"Downhill Jam Classic":{
 		"connects_to": ["New Orleans Classic", "Training Classic"],
 		"requires": "|Downhill Jam Classic Unlock|"
 	},
-	"New Orleans Classic:"{
+	"New Orleans Classic":{
 		"connects_to": ["Boston Classic"],
 		"requires": "|New Orleans Classic Unlock|"
 	},
-	"Training Classic:"{
+	"Training Classic":{
 		"connects_to": ["Boston Classic"],
 		"requires": "|Training Classic Unlock|"
 	},
-	"Boston Classic:"{
+	"Boston Classic":{
 		"connects_to": ["Canada Classic", "Philedelphia Classic"],
 		"requires": "|Boston Classic Unlock|"
 	},
-	"Canada Classic:"{
+	"Canada Classic":{
 		"connects_to": ["Los Angeles Classic"],
 		"requires": "|Canada Classic Unlock|"
 	},
-	"Philedelphia Classic:"{
+	"Philedelphia Classic":{
 		"connects_to": ["Los Angeles Classic"],
 		"requires": "|Philedelphia Classic Unlock|"
 	},
-	"Los Angeles Classic:"{
+	"Los Angeles Classic":{
 		"connects_to": ["The Triangle Classic"],
 		"requires": "|Los Angeles Classic Unlock|"
 	},
-	"The Triangle Classic:"{
+	"The Triangle Classic":{
 		"requires": "|The Triangle Classic Unlock|"
 	},
 	"Skatopia Bam":{
