@@ -167,7 +167,7 @@
 		{"name": "Skatopia - A Clear Path", "region": "Skatopia Secret", "sort-key": "l6-c4-t3"},
 		{"name": "Skatopia - Manual Up a Slope", "region": "Skatopia Secret", "sort-key": "l6-c4-t4"},
 
-				{"name": "Barcelona Classic - High Score", "region": "Barcelona Classic", "sort-key": "cl01-01"},
+		{"name": "Barcelona Classic - High Score", "region": "Barcelona Classic", "sort-key": "cl01-01"},
 		{"name": "Barcelona Classic - Pro Score", "region": "Barcelona Classic", "sort-key": "cl01-02"},
 		{"name": "Barcelona Classic - Sick Score", "region": "Barcelona Classic", "sort-key": "cl01-03"},
 		{"name": "Barcelona Classic - High Combo", "region": "Barcelona Classic", "sort-key": "cl01-04"},
