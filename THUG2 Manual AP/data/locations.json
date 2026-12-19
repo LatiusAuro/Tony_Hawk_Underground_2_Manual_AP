@@ -3,15 +3,15 @@
     "_comment": "TODO - Nothing for now! All locations are set up!",
 	
 	"data": [
-		{"name": "Training - Keep the Focus", "region": "Training You", "sort-key": "l0-c1-t1"},
+		{"name": "Training - Keep the Focus", "region": "Training You", "sort-key": "l0-c1-t1", "dont_place_item_category": ["WDT Points"]},
 		
-		{"name": "First WDT Points", "region": "WDT Points", "requires": "{ItemValue(tour_points:25)}", "sort-key": "points-0"},
-		{"name": "WDT Milestone 1 - 500pts",  "region": "WDT Points", "requires": "{ItemValue(tour_points:500)}",  "sort-key": "points-1"},
-		{"name": "WDT Milestone 2 - 1000pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:1000)}", "sort-key": "points-2"},
-		{"name": "WDT Milestone 3 - 1500pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:1500)}", "sort-key": "points-3"},
-		{"name": "WDT Milestone 4 - 2000pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:2000)}", "sort-key": "points-4"},
-		{"name": "WDT Milestone 5 - 2500pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:2500)}", "sort-key": "points-5"},
-		{"name": "WDT Milestone 6 - 3000pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:3000)}", "sort-key": "points-6", "place_item": ["Skatopia Bam Unlock"]},
+		{"name": "First WDT Points", "region": "WDT Points", "requires": "{ItemValue(tour_points:25)}", "sort-key": "points-0", "dont_place_item_category": ["WDT Points"]},
+		{"name": "WDT Milestone 1 - 600pts",  "region": "WDT Points", "requires": "{ItemValue(tour_points:600)}",  "sort-key": "points-1", "dont_place_item_category": ["WDT Points"]},
+		{"name": "WDT Milestone 2 - 1200pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:1200)}", "sort-key": "points-2", "dont_place_item_category": ["WDT Points"]},
+		{"name": "WDT Milestone 3 - 1800pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:1800)}", "sort-key": "points-3", "dont_place_item_category": ["WDT Points"]},
+		{"name": "WDT Milestone 4 - 2600pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:2600)}", "sort-key": "points-4", "dont_place_item_category": ["WDT Points"]},
+		{"name": "WDT Milestone 5 - 3400pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:3400)}", "sort-key": "points-5", "dont_place_item_category": ["WDT Points"]},
+		{"name": "WDT Milestone 6 - 4000pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:4000)}", "sort-key": "points-6", "place_item": ["Skatopia Bam Unlock"]},
 		
 		{"name": "Boston - Find the Special Guest", "region": "Boston You", "sort-key": "l1-c1-t1"},
 		{"name": "Boston - Find Ben Franklin", "region": "Boston You", "sort-key": "l1-c1-t2"},
