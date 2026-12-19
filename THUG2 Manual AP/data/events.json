@@ -15,7 +15,6 @@
 		{"name": "Skatopia Bam Unlock", "region": "WDT Points", "requires": "ItemValue(tour_points:3000)", "visible": true},
 		
 		{"name": "Karma Finds a Way", "region": "Australia Beaver Challenge", "requires": "|Messing with Beaverhausen:ALL|", "visible": true},
-		{"name": "Primed to Blow", "region": "Skatopia Bam", "requires": "|Firework Primed:ALL|"},
-		{"name": "World Destruction Tour Victor", "region": "Skatopia Escape Line", "copy_location": "Skatopia - Escape Line", "visible": true}
+		{"name": "Primed to Blow", "region": "Skatopia Bam", "requires": "|Firework Primed:ALL|"}
 	]
 }
