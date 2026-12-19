@@ -319,7 +319,7 @@
 		{"name": "The Triangle Classic - Collect The Five Treasure Chests", "region": "The Triangle Classic", "sort-key": "cl13-07", "category": ["Classic"]},
 		{"name": "The Triangle Classic - Get the Secret Tape", "region": "The Triangle Classic", "sort-key": "cl13-08", "category": ["Classic"]},
 		{"name": "The Triangle Classic - Activate The Triangles!", "region": "The Triangle Classic", "sort-key": "cl13-09", "category": ["Classic"]},
-		{"name": "The Triangle Classic - Bust a Lip Trip on the UFO!", "region": "The Triangle Classic", "sort-key": "cl13-10", "category": ["Classic"]}
+		{"name": "The Triangle Classic - Bust a Lip Trip on the UFO!", "region": "The Triangle Classic", "sort-key": "cl13-10", "category": ["Classic"]},
 		
 		{"name": "Skatopia - Spin Bomb", "region": "Skatopia Bam", "sort-key": "l6-c5-t1", "place_item": ["Firework Primed"]},
 		{"name": "Skatopia - Rockets Battery", "region": "Skatopia Bam", "sort-key": "l6-c5-t2", "place_item": ["Firework Primed"]},
