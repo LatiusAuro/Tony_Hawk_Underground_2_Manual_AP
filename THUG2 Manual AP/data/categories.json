@@ -7,6 +7,7 @@
 	"Level Unlock": {},
 	"Level Upgrade Unlock": {},
 	"Classic": {"yaml_option": ["classic_mode"]},
+	"Story Only": {"yaml_option": ["!classic_mode"]},
 	"Stat Points": {"yaml_option": ["stat_rando"]},
 	"metaitem": {"hidden": true}
 }
