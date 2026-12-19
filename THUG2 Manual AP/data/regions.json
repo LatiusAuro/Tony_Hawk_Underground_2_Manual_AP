@@ -25,7 +25,7 @@
 		"requires": "|Barcelona Pro Unlock|"
 	},
 	"Barcelona Guest":{
-		"requires": "|Barcelona Guest Unlock|"
+		"requires": "|Barcelona Guest Unlock| AND |Barcelona Bull Rush|"
 	},
 	"Barcelona Secret":{
 		"requires": "|Barcelona Secret Unlock|"
