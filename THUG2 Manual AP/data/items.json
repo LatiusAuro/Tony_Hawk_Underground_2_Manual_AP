@@ -171,7 +171,7 @@
 		},
 		{
 			"name": "Australia Beaver Unlock",
-			"category": ["Level Unlock"],
+			"category": ["Level Upgrade Unlock"],
 			"progression": true
 		},
 		{
@@ -181,7 +181,7 @@
 		},
 		{
 			"name": "New Orleans Equalizer Unlock",
-			"category": ["Level Unlock"],
+			"category": ["Level Upgrade Unlock"],
 			"progression": true
 		},
 		{
@@ -191,10 +191,12 @@
 		},
 		{
 			"name": "Skatopia Bam Unlock",
+			"category": ["Level Upgrade Unlock"],
 			"progression": true
 		},
 		{
 			"name": "Skatopia Escape Unlock",
+			"category": ["Level Upgrade Unlock"],
 			"progression": true
 		},
 		{
