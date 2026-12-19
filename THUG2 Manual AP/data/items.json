@@ -208,6 +208,20 @@
 			"name": "Firework Primed",
 			"category": ["metaitem"],
 			"count": 5
-		}
+		},
+		{"name": "Barcelona Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "Australia Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "Skatopia Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "Berlin Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "Airport Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "School Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "Downhill Jam Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "New Orleans Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "Training Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "Boston Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "Canada Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "Philedelphia Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "Los Angeles Classic Unlock", "category": ["Classic Level Unlock"], "progression": true},
+		{"name": "The Triangle Classic Unlock", "category": ["Classic Level Unlock"], "progression": true}
 	]
 }
