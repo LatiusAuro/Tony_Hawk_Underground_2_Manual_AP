@@ -203,6 +203,6 @@
 		{"name": "Ollie Stat Points", "category": ["Stat Points"], "count": 7},
 		{"name": "Speed Stat Points", "category": ["Stat Points"], "count": 7},
 		{"name": "Switch Stat Points", "category": ["Stat Points"], "count": 7},
-		{"name": "Manual Stat Points", "category": ["Stat Points"], "count": 7},
+		{"name": "Manual Stat Points", "category": ["Stat Points"], "count": 7}
 	]
 }
