@@ -5,7 +5,7 @@
 	"data": [
 		{"name": "Training - Keep the Focus", "region": "Training You", "sort-key": "l0-c1-t1", "dont_place_item_category": ["WDT Points"]},
 		
-		{"name": "First WDT Points", "region": "WDT Points", "requires": "{ItemValue(tour_points:25)}", "sort-key": "points-0", "dont_place_item_category": ["WDT Points"]},
+		{"name": "First WDT Points", "region": "WDT Points", "requires": "{ItemValue(tour_points:20)}", "sort-key": "points-0", "dont_place_item_category": ["WDT Points"]},
 		{"name": "WDT Milestone 1 - 600pts",  "region": "WDT Points", "requires": "{ItemValue(tour_points:600)}",  "sort-key": "points-1", "dont_place_item_category": ["WDT Points"]},
 		{"name": "WDT Milestone 2 - 1200pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:1200)}", "sort-key": "points-2", "dont_place_item_category": ["WDT Points"]},
 		{"name": "WDT Milestone 3 - 1800pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:1800)}", "sort-key": "points-3", "dont_place_item_category": ["WDT Points"]},
