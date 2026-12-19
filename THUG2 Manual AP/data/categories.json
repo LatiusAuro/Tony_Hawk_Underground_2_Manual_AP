@@ -6,6 +6,6 @@
 	"Secret Unlock": {},
 	"Level Unlock": {},
 	"Level Upgrade Unlock": {},
-	"Classic Level Unlock": {"yaml_option": ["enable_classic_mode"]},
+	"Classic Level Unlock": {"yaml_option": ["classic_mode"]},
 	"metaitem": {"hidden": true}
 }
