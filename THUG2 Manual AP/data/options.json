@@ -23,7 +23,10 @@
 			"type": "Toggle",
 			"display_name": "Enable Classic Mode Levels",
 			"default": false,
-			"description": "If enabled, adds items and checks for Classic Mode."
+			"description": [
+				"If enabled, adds items and checks for Classic Mode.",
+				"This adds 140 locations and 14 items."
+			]
 		},
 		"stat_rando":{
 			"type": "Toggle",
