@@ -25,7 +25,7 @@
 			"default": false,
 			"description": [
 				"If enabled, adds items and checks for Classic Mode.",
-				"This adds 140 locations and 57 items, and changes the WDT Point pool."
+				"This adds 140 locations and 59 items, and changes the WDT Point pool to include more 25pt items."
 			]
 		},
 		"stat_rando":{
