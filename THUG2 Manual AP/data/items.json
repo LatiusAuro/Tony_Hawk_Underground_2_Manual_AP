@@ -6,8 +6,8 @@
 		{"name": "75 WDT Points",  "category": ["WDT Points", "Story Only"], "count": 20, "progression": true, "sort-key": "3-points", "value": {"tour_points": 75}},
 		{"name": "100 WDT Points", "category": ["WDT Points", "Story Only"], "count": 10, "progression": true, "sort-key": "4-points", "value": {"tour_points": 100}},
 		
-		{"name": "20pts for Team Tony",  "category": ["WDT Points", "Classic"], "count": 115, "progression": true, "sort-key": "5-points", "value": {"tour_points": 20}},
-		{"name": "40pts for Team Tony",  "category": ["WDT Points", "Classic"], "count": 30, "progression": true, "sort-key": "6-points", "value": {"tour_points": 40}},
+		{"name": "20pts for Team Tony",  "category": ["WDT Points", "Classic"], "count": 95, "progression": true, "sort-key": "5-points", "value": {"tour_points": 20}},
+		{"name": "40pts for Team Tony",  "category": ["WDT Points", "Classic"], "count": 40, "progression": true, "sort-key": "6-points", "value": {"tour_points": 40}},
 		{"name": "60pts for Team Tony",  "category": ["WDT Points", "Classic"], "count": 20, "progression": true, "sort-key": "7-points", "value": {"tour_points": 60}},
 		{"name": "80pts for Team Tony",  "category": ["WDT Points", "Classic"], "count": 10,  "progression": true, "sort-key": "8-points", "value": {"tour_points": 80}},
 		{"name": "100pts for Team Tony", "category": ["WDT Points", "Classic"], "count": 5,  "progression": true, "sort-key": "9-points", "value": {"tour_points": 100}},
