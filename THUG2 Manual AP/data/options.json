@@ -19,6 +19,12 @@
 				"SICK": 800
 			}
 		},
+		"classic_mode":{
+			"type": "Toggle",
+			"display_name": "Enable Classic Mode Levels",
+			"default": false,
+			"description": "If enabled, adds items and checks for Classic Mode."
+		},
 		"progressive_characters": {
 			"type": "Toggle",
 			"display_name": "Progressive Character Unlocks",
