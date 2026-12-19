@@ -3,6 +3,7 @@
 	"data": [
 		{"name": "Boston RV Ramp Active", "region": "Boston Secret", "copy_location": "Boston - Jump the Cars"},
 		{"name": "Barcelona Maremagnum Access", "region": "Barcelona You", "copy_location": "Barcelona - Help Peg Leg"},
+		{"name": "Barcelona Bull Rush", "region": "Barcelona You", "copy_location": "Barcelona - Free the Bull Fighter"},
 		{"name": "Freed Berlin's Spirits", "region": "Berlin You", "copy_location": "Berlin - Free the Spirits"},
 		{"name": "Australia's Sleeping Beauty", "region": "Australia You", "copy_location": "Australia - Wake Up Sleeping Beauty"},
 		{"name": "Spooky New Orleans", "region": "New Orleans You", "copy_location": "New Orleans - Raise the Dead"},
