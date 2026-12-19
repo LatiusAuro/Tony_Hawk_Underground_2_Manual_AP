@@ -1,58 +1,59 @@
 {
+	"$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
 	"Training You":{
 		"starting": true,
 		"connects_to": ["Boston You"]
 	},
 	"Boston You":{
-		"connects_to": ["Boston Pro", "Boston Franklin", "Boston Jessie", "Barcelona You"],
+		"connects_to": ["Boston Pro", "Boston Guest", "Boston Secret", "Barcelona You"],
 		"requires": "|Boston Unlock|"
 	},
 	"Boston Pro":{
 		"requires": "|Boston Pro Unlock|"
 	},
-	"Boston Franklin":{
+	"Boston Guest":{
 		"requires": "|Boston Guest Unlock|"
 	},
-	"Boston Jessie":{
+	"Boston Secret":{
 		"requires": "|Boston Secret Unlock|"
 	},
 	"Barcelona You":{
-		"connects_to": ["Barcelona Pro", "Barcelona Bull Fighter", "Barcelona Steve-O", "Berlin You"],
+		"connects_to": ["Barcelona Pro", "Barcelona Guest", "Barcelona Secret", "Berlin You"],
 		"requires": "|Barcelona Unlock|"
 	},
 	"Barcelona Pro":{
 		"requires": "|Barcelona Pro Unlock|"
 	},
-	"Barcelona Bull Fighter":{
+	"Barcelona Guest":{
 		"requires": "|Barcelona Guest Unlock|"
 	},
-	"Barcelona Steve-O":{
+	"Barcelona Secret":{
 		"requires": "|Barcelona Secret Unlock|"
 	},
 	"Berlin You":{
-		"connects_to": ["Berlin Pro", "Berlin Graffiti Tagger", "Berlin Paulie", "Australia You"],
+		"connects_to": ["Berlin Pro", "Berlin Guest", "Berlin Secret", "Australia You"],
 		"requires": "|Berlin Unlock|"
 	},
 	"Berlin Pro":{
 		"requires": "|Berlin Pro Unlock|"
 	},
-	"Berlin Graffiti Tagger":{
+	"Berlin Guest":{
 		"requires": "|Berlin Guest Unlock|"
 	},
-	"Berlin Paulie":{
+	"Berlin Secret":{
 		"requires": "|Berlin Secret Unlock|"
 	},
 	"Australia You":{
-		"connects_to": ["Australia Pro", "Australia Shrimp Vendor", "Australia Aborigine", "Australia Beaver Challenge"],
+		"connects_to": ["Australia Pro", "Australia Guest", "Australia Secret", "Australia Beaver Challenge"],
 		"requires": "|Australia Unlock|"
 	},
 	"Australia Pro":{
 		"requires": "|Australia Pro Unlock|"
 	},
-	"Australia Shrimp Vendor":{
+	"Australia Guest":{
 		"requires": "|Australia Guest Unlock|"
 	},
-	"Australia Aborigine":{
+	"Australia Secret":{
 		"requires": "|Australia Secret Unlock| AND |Australia's Sleeping Beauty|"
 	},
 	"Australia Beaver Challenge":{
@@ -60,16 +61,16 @@
 		"requires": "|Australia Beaver Unlock|"
 	},
 	"New Orleans You":{
-		"connects_to": ["New Orleans Pro", "New Orleans Jester", "New Orleans Witch Doctor", "New Orleans Equalizer"],
+		"connects_to": ["New Orleans Pro", "New Orleans Guest", "New Orleans Secret", "New Orleans Equalizer"],
 		"requires": "|Karma Finds a Way|"	
 	},
 	"New Orleans Pro":{
 		"requires": "|New Orleans Pro Unlock|"
 	},
-	"New Orleans Jester":{
+	"New Orleans Guest":{
 		"requires": "|New Orleans Guest Unlock|"
 	},
-	"New Orleans Witch Doctor":{
+	"New Orleans Secret":{
 		"requires": "|New Orleans Secret Unlock| AND |Spooky New Orleans|"
 	},
 	"New Orleans Equalizer":{
@@ -77,16 +78,16 @@
 		"requires": "|New Orleans Equalizer Unlock|"	
 	},
 	"Skatopia You":{
-		"connects_to": ["Skatopia Pro", "Skatopia Ryan", "Skatopia Bigfoot", "Skatopia Bam"],
+		"connects_to": ["Skatopia Pro", "Skatopia Guest", "Skatopia Secret", "Skatopia Bam"],
 		"requires": "|Skatopia Unlock|"
 	},
 	"Skatopia Pro":{
 		"requires": "|Skatopia Pro Unlock|"
 	},
-	"Skatopia Ryan":{
+	"Skatopia Guest":{
 		"requires": "|Skatopia Guest Unlock|"
 	},
-	"Skatopia Bigfoot":{
+	"Skatopia Secret":{
 		"requires": "|Skatopia Secret Unlock| AND |Skatpoia's Chainsaw Skateboard|"
 	},
 	"Skatopia Bam":{

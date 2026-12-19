@@ -1,8 +1,17 @@
 {
-	"_comment": "TODO - Nothing for now! All locations are set up!"
+	"$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+    "_comment": "TODO - Nothing for now! All locations are set up!",
 	
 	"data": [
 		{"name": "Training - Keep the Focus", "region": "Training You", "sort-key": "l0-c1-t1"},
+		
+		{"name": "First WDT Points", "region": "WDT Points", "requires": "{ItemValue(tour_points:25)}", "sort-key": "points-0"},
+		{"name": "WDT Milestone 1 - 500pts",  "region": "WDT Points", "requires": "{ItemValue(tour_points:500)}",  "sort-key": "points-1"},
+		{"name": "WDT Milestone 2 - 1000pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:1000)}", "sort-key": "points-2"},
+		{"name": "WDT Milestone 3 - 1500pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:1500)}", "sort-key": "points-3"},
+		{"name": "WDT Milestone 4 - 2000pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:2000)}", "sort-key": "points-4"},
+		{"name": "WDT Milestone 5 - 2500pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:2500)}", "sort-key": "points-5"},
+		{"name": "WDT Milestone 6 - 3000pts", "region": "WDT Points", "requires": "{ItemValue(tour_points:3000)}", "sort-key": "points-6", "place_item": ["Skatopia Bam Unlock"]},
 		
 		{"name": "Boston - Find the Special Guest", "region": "Boston You", "sort-key": "l1-c1-t1"},
 		{"name": "Boston - Find Ben Franklin", "region": "Boston You", "sort-key": "l1-c1-t2"},
@@ -104,7 +113,8 @@
 		{"name": "Australia - Mini Go-Kart Blast Off", "region": "Australia Secret", "sort-key": "l4-c4-t3"},
 		{"name": "Australia - Help Local Skate Rats", "region": "Australia Secret", "sort-key": "l4-c4-t4"},
 		{"name": "Australia - Piss off the Construction Workers", "region": "Australia Beaver Challenge", "sort-key": "l4-c5-t1", "place_item": ["Messing with Beaverhausen"]},
-		{"name": "Australia - Australia - Piss off the Bikini Girls", "region": "Australia Beaver Challenge", "sort-key": "l4-c5-t2", "place_item": ["Messing with Beaverhausen"]},
+		{"name": "Australia - Piss off the Bikini Girls", "region": "Australia Beaver Challenge", "sort-key": "l4-c5-t2", "place_item": ["Messing with Beaverhausen"]},
+		{"name": "Australia - Sparrow's Karma", "region": "Australia Beaver Challenge", "sort-key": "l4-c5-t3", "requires": "|Karma Finds a Way|", "place_item": ["New Orleans Unlock"]},
 		
 		{"name": "New Orleans - Arcade Machine High Score", "region": "New Orleans You", "sort-key": "l5-c1-t1"},
 		{"name": "New Orleans - Dance, Dance, Dance", "region": "New Orleans You", "sort-key": "l5-c1-t2"},
@@ -124,7 +134,7 @@
 		{"name": "New Orleans - Big and Focused", "region": "New Orleans Pro", "sort-key": "l5-c2-t8"},
 		{"name": "New Orleans - Girls Gone Crazy Parade", "region": "New Orleans Guest", "sort-key": "l5-c3-t1"},
 		{"name": "New Orleans - Drop a Hurricane", "region": "New Orleans Guest", "sort-key": "l5-c3-t2"},
-		{"name": "New Orleans - Team Challenge", "region": "New Orleans Guest", "sort-key": "l5-c3-t3", "requires": "|New Orleans Pro|"},
+		{"name": "New Orleans - Team Challenge", "region": "New Orleans Guest", "sort-key": "l5-c3-t3", "requires": "|New Orleans Pro Unlock|"},
 		{"name": "New Orleans - Balcony Breaker", "region": "New Orleans Guest", "sort-key": "l5-c3-t4"},
 		{"name": "New Orleans - Tricycle Vs Zombie", "region": "New Orleans Secret", "sort-key": "l5-c4-t1"},
 		{"name": "New Orleans - Super Trash", "region": "New Orleans Secret", "sort-key": "l5-c4-t2"},
@@ -156,6 +166,7 @@
 		{"name": "Skatopia - Grow Some Plants", "region": "Skatopia Secret", "sort-key": "l6-c4-t2"},
 		{"name": "Skatopia - A Clear Path", "region": "Skatopia Secret", "sort-key": "l6-c4-t3"},
 		{"name": "Skatopia - Manual Up a Slope", "region": "Skatopia Secret", "sort-key": "l6-c4-t4"},
+		
 		{"name": "Skatopia - Spin Bomb", "region": "Skatopia Bam", "sort-key": "l6-c5-t1", "place_item": ["Firework Primed"]},
 		{"name": "Skatopia - Rockets Battery", "region": "Skatopia Bam", "sort-key": "l6-c5-t2", "place_item": ["Firework Primed"]},
 		{"name": "Skatopia - Fountain O' Glory", "region": "Skatopia Bam", "sort-key": "l6-c5-t3", "place_item": ["Firework Primed"]},

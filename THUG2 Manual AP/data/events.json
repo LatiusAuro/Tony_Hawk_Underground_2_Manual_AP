@@ -1,4 +1,5 @@
 {
+	"$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.events.schema.json",
 	"data": [
 		{"name": "Boston RV Ramp Active", "region": "Boston Secret", "copy_location": "Boston - Jump the Cars"},
 		{"name": "Barcelona Maremagnum Access", "region": "Barcelona You", "copy_location": "Barcelona - Help Peg Leg"},
@@ -7,14 +8,7 @@
 		{"name": "Spooky New Orleans", "region": "New Orleans You", "copy_location": "New Orleans - Raise the Dead"},
 		{"name": "Skatpoia's Chainsaw Skateboard", "region": "Skatopia You", "copy_location": "Skatopia - Locate the Chainsaw"},
 		
-		{"name": "Barcelona Unlock", "region": "WDT Points", "requires": "ItemValue(tour_points:500)", "visible": true},
-		{"name": "Berlin Unlock", "region": "WDT Points", "requires": "ItemValue(tour_points:1000)", "visible": true},
-		{"name": "Australia Unlock", "region": "WDT Points", "requires": "ItemValue(tour_points:1500)", "visible": true},
-		{"name": "Australia Beaver Unlock", "region": "WDT Points", "requires": "ItemValue(tour_points:2000)", "visible": true},
-		{"name": "New Orleans Equalizer Unlock", "region": "WDT Points", "requires": "ItemValue(tour_points:2500)", "visible": true},
-		{"name": "Skatopia Bam Unlock", "region": "WDT Points", "requires": "ItemValue(tour_points:3000)", "visible": true},
-		
-		{"name": "Karma Finds a Way", "region": "Australia Beaver Challenge", "requires": "|Messing with Beaverhausen:ALL|", "visible": true},
+		{"name": "Karma Finds a Way", "region": "Australia Beaver Challenge", "requires": "|Messing with Beaverhausen:ALL|"},
 		{"name": "Primed to Blow", "region": "Skatopia Bam", "requires": "|Firework Primed:ALL|"}
 	]
 }

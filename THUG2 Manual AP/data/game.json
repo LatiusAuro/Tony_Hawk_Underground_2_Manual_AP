@@ -1,4 +1,5 @@
 {
+	"$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
 	"game": "Tony Hawk's Underground 2",
 	"creator": "Aurora Lucias",
 	"filler_item_name": "Sparrow Steals your Check",

@@ -1,5 +1,6 @@
 {
-	"user":{
+	"$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.options.schema.json",
+    "user":{
 		"point_requirement":{
 			"type": "Range",
 			"display_name": "WDT Points Required",

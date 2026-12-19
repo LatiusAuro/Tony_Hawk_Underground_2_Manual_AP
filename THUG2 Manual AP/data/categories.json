@@ -1,5 +1,6 @@
 {
-	"WDT Points": {},
+	"$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.categories.schema.json",
+    "WDT Points": {},
 	"Pro Unlock": {},
 	"Guest Unlock": {},
 	"Secret Unlock": {},
